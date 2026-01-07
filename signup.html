@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Signup Form</title>
+    <style>
+      body {
+        font-family: Arial;
+      }
+      table {
+        border-collapse: collapse;
+        margin: auto;
+        width: 700px;
+      }
+      td {
+        padding: 8px;
+        border: 1px solid black;
+      }
+      h2 {
+        text-align: center;
+        color: red;
+      }
+    </style>
+
+    <!-- Linking External JavaScript File -->
+    <script src="signupval.js"></script>
+  </head>
+
+  <body>
+    <h2>Please signup here!!!</h2>
+
+    <form name="signup" onsubmit="return validate()">
+      <table>
+        <tr>
+          <td>Enter UserName:</td>
+          <td><input type="text" name="username" id="username" /></td>
+        </tr>
+
+        <tr>
+          <td>Enter Password:</td>
+          <td><input type="password" name="password" id="password" /></td>
+        </tr>
+
+        <tr>
+          <td>Confirm Password:</td>
+          <td><input type="password" name="cpassword" id="cpass" /></td>
+        </tr>
+
+        <tr>
+          <td>Select Gender:</td>
+          <td>
+            <input type="radio" name="gender" value="Male" /> Male
+            <input type="radio" name="gender" value="Female" /> Female
+          </td>
+        </tr>
+
+        <tr>
+          <td>Enter Mobile Number:</td>
+          <td><input type="text" name="mobile" id="phone" /></td>
+        </tr>
+
+        <tr>
+          <td>Enter DOB:</td>
+          <td><input type="date" name="dob" id="dob" /></td>
+        </tr>
+
+        <tr>
+          <td>Enter Address:</td>
+          <td><textarea rows="4" cols="30"></textarea></td>
+        </tr>
+
+        <tr>
+          <td>Select Qualification:</td>
+          <td>
+            <select name="qualification" id="qualification">
+              <option value="">Select</option>
+              <option>B.Tech</option>
+              <option>M.Tech</option>
+              <option>MCA</option>
+              <option>BCA</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Choose your Skills:</td>
+          <td>
+            <select name="skills" id="skills">
+              <option value="">Select</option>
+              <option>Python</option>
+              <option>HTML/CSS</option>
+              <option>Javascript</option>
+              <option>SQL</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Preferred Shift:</td>
+          <td>
+            <input type="radio" name="shift" /> DayShift
+            <input type="radio" name="shift" /> NightShift
+            <input type="radio" name="shift" /> Day/Night
+          </td>
+        </tr>
+
+        <tr>
+          <td>Upload your resume:</td>
+          <td><input type="file" name="resume" id="resume" /></td>
+        </tr>
+
+        <tr>
+          <td colspan="2" align="center">
+            <input type="submit" value="Register" />
+            <input type="reset" value="Reset" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
